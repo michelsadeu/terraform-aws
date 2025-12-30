@@ -1,0 +1,24 @@
+# Credentials and private keys
+creds/
+
+# Terraform state
+*.tfstate
+*.tfstate.backup
+
+# Terraform directories and lock
+.terraform/
+.terraform.lock.hcl
+
+# Private keys
+*.pem
+
+# Local files
+ip_ec2.txt
+
+# IDE/editor
+.vscode/
+.idea/
+*.swp
+
+# OS files
+.DS_Store
